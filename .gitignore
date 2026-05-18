@@ -1,0 +1,48 @@
+# Node.js / npm
+node_modules/
+npm-debug.log
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Built files
+/dist
+/build
+
+# IDEs and editors
+.idea/
+*.swp
+*~
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Docker
+/docker-build.log
+
+# Miscellaneous
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.h thumbs.db
+Thumbs.db

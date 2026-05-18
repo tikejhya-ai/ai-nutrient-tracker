@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Nutrient Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🥗 AI Nutrient Tracker</h1>
+            <p>Track your nutrition effortlessly with AI-powered food logging</p>
+        </header>
+
+        <main>
+            <!-- Food Logging Section -->
+            <section class="food-log">
+                <h2>Log Your Meal</h2>
+                <form id="foodForm">
+                    <div class="form-group">
+                        <label for="foodInput">What did you eat?</label>
+                        <input type="text" id="foodInput" placeholder="e.g., 2 eggs and toast, apple + banana, chicken breast with rice" required>
+                        <small>Use natural language - we'll parse it for you!</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="mealTime">When did you eat this?</label>
+                        <input type="datetime-local" id="mealTime" value="" >
+                    </div>
+                    <button type="submit" class="btn-primary">Log Food</button>
+                </form>
+                <div id="formResult" class="result-message"></div>
+            </section>
+
+            <!-- Today's Nutrients Section -->
+            <section class="nutrients-summary">
+                <h2>Today's Nutrition</h2>
+                <div class="nutrients-grid" id="todayNutrients">
+                    <div class="nutrient-card">
+                        <h3>Calories</h3>
+                        <p class="nutrient-value" id="caloriesValue">0</p>
+                        <p class="nutrient-unit">kcal</p>
+                    </div>
+                    <div class="nutrient-card">
+                        <h3>Protein</h3>
+                        <p class="nutrient-value" id="proteinValue">0</p>
+                        <p class="nutrient-unit">g</p>
+                    </div>
+                    <div class="nutrient-card">
+                        <h3>Carbs</h3>
+                        <p class="nutrient-value" id="carbsValue">0</p>
+                        <p class="nutrient-unit">g</p>
+                    </div>
+                    <div class="nutrient-card">
+                        <h3>Fat</h3>
+                        <p class="nutrient-value" id="fatValue">0</p>
+                        <p class="nutrient-unit">g</p>
+                    </div>
+                    <div class="nutrient-card">
+                        <h3>Fiber</h3>
+                        <p class="nutrient-value" id="fiberValue">0</p>
+                        <p class="nutrient-unit">g</p>
+                    </div>
+                    <div class="nutrient-card">
+                        <h3>Sugar</h3>
+                        <p class="nutrient-value" id="sugarValue">0</p>
+                        <p class="nutrient-unit">g</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Insights Section -->
+            <section class="insights">
+                <h2>Insights & Suggestions</h2>
+                <div id="insightsList" class="insights-list">
+                    <!-- Insights will be populated here -->
+                </div>
+            </section>
+
+            <!-- Recent Entries Section -->
+            <section class="recent-entries">
+                <h2>Recent Entries</h2>
+                <div id="recentEntries" class="entries-list">
+                    <!-- Recent entries will be populated here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>AI Comprehensive Nutrient Tracking System • Built with ❤️</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
